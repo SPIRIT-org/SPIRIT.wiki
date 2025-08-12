@@ -1,6 +1,6 @@
 **Welcome to the SPIRIT wiki: Your source for SPIRIT documentation.**
 
-Visit the [Table of contents](https://wiki.archlinux.org/title/Table_of_contents) for a listing of article categories.
+**Visit the [Table of contents](https://wiki.archlinux.org/title/Table_of_contents) for a listing of article categories.**
 
 > [!NOTE]
 > This is a work in progress!
@@ -23,20 +23,22 @@ Notable questions and facts about SPIRIT.
 
 # 2 Our community
 
-[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)
+**[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
+The starting point for those willing to contribute to the project.
 
-[Discord](discord.gg/zBG4KdHJWx)
+**[Discord](discord.gg/zBG4KdHJWx)**
+Discord server for SPIRIT smartphone discussions and development, people interested in engineering and V Electronics enjoyers.
 
-[V Electronics YT](https://www.youtube.com/@V_Electronics)
+**[V Electronics YT](https://www.youtube.com/@V_Electronics)**
 
-[V Electronics Twitch](https://www.twitch.tv/v_electronics)
+**[V Electronics Twitch](https://www.twitch.tv/v_electronics)**
 
-[V Electronics Patreon](patreon.com/VElectronics)
+**[V Electronics Patreon](https://www.patreon.com/VElectronics)**
 
 # 3 Wiki interactions
 
-[Contributing to the wiki]()
+**[Contributing to the wiki]()**
 The starting point for those willing to contribute to the wiki.
 
-[Editing help]()
+**[Editing help]()**
 Tutorial on editing articles and introduction to Markdown syntax.
