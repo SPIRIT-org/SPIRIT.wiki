@@ -5,7 +5,7 @@
 
 # **Table of contents**
 
-# 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
+# 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT/wiki/Overview-technical-specs.md)
 
 ###    1.1. [SoM (Compute Module)]()
 
@@ -21,7 +21,7 @@
 
 ###    1.7. [Touchscreen]()
 
-# 2. [Hardware & electronics](https://github.com/barbarjan/SPIRIT#hardware-and-electronics)
+# 2. [Hardware & electronics](https://github.com/barbarjan/SPIRIT/wiki/Hardware-electronics)
 
 ###    1.1 [Motherboard]()
 
@@ -41,7 +41,7 @@
 
 # 10. [Compliance and legality](https://github.com/barbarjan/SPIRIT#compliance-and-legality)
 
-# 11. [Community]()
+# 11. [Community](https://github.com/V3lectronics/SPIRIT/wiki/Community)
 
 # 12. [Wiki contribution guide](https://github.com/V3lectronics/SPIRIT/wiki/Wiki-contribution-guide)
 
@@ -49,18 +49,3 @@
 
 # 13. [External resources](https://github.com/barbarjan/SPIRIT#resources)
 
-**[Discord](discord.gg/zBG4KdHJWx)**
-
-**[V Electronics YT](https://www.youtube.com/@V_Electronics)**
-
-**[V Electronics Twitch](https://www.twitch.tv/v_electronics)**
-
-**[V Electronics Patreon](https://www.patreon.com/VElectronics)**
-
-# **Wiki interactions**
-
-**[Contributing to the wiki]()**
-The starting point for those willing to contribute to the wiki.
-
-**[Editing help]()**
-Tutorial on editing articles and introduction to Markdown syntax.
