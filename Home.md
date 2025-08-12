@@ -1,61 +1,56 @@
 **Welcome to the SPIRIT wiki: Your source for SPIRIT documentation.**
 
+# **Table of contents**
+
+<details open>
+<summary>Table of Contents</summary>
+
 # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
-##    1.1. [SoM (Compute Module)]()
+###    1.1. [SoM (Compute Module)]()
 
-##    1.2. [CPU]()
+###    1.2. [CPU]()
 
-##    1.3. [RAM]()
+###    1.3. [RAM]()
 
-##    1.4. [Storage]()
+###    1.4. [Storage]()
 
-##    1.5 [Battery]()
+###    1.5 [Battery]()
 
-##    1.6. [Connectivity (IO)]()
+###    1.6. [Connectivity (IO)]()
 
-##    1.7. [Touchscreen]()
+###    1.7. [Touchscreen]()
 
 # 2. [Hardware & electronics](https://github.com/barbarjan/SPIRIT#hardware-and-electronics)
 
-##    1.1 [Motherboard]()
+###    1.1 [Motherboard]()
 
 # 3. [Software and operating system](https://github.com/barbarjan/SPIRIT#software-and-operating-system)
 
-# 4. [DIY build guide](https://github.com/barbarjan/SPIRIT#diy-build-guide)
+# 4. [DIY build guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
 
-# 5. [Parts list](https://github.com/barbarjan/SPIRIT#parts-list)
+# 5. [DIY repair guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
 
-# 6. [Cost](https://github.com/barbarjan/SPIRIT#cost)
+# 6. [Parts list](https://github.com/barbarjan/SPIRIT#parts-list)
 
-# 7. [Ethical and environmental concerns](https://github.com/barbarjan/SPIRIT#ethical-and-environmental-concerns)
+# 7. [Cost](https://github.com/barbarjan/SPIRIT#cost)
 
-# 8. [Compliance and legality](https://github.com/barbarjan/SPIRIT#compliance-and-legality)
+# 8. [Ethical and environmental concerns](https://github.com/barbarjan/SPIRIT#ethical-and-environmental-concerns)
 
-# 9. [External resources](https://github.com/barbarjan/SPIRIT#resources)
+# 9. [Compliance and legality](https://github.com/barbarjan/SPIRIT#compliance-and-legality)
 
+# 10. [Frequently Asked Questions]()
 
+# 11. [External resources](https://github.com/barbarjan/SPIRIT#resources)
 
-**Visit the [Table of contents](https://wiki.archlinux.org/title/Table_of_contents) for a listing of article categories.**
+</details>
 
-# 1 Information about the project
-
-**[SPIRIT overview & technical specs]()**
-An overview of SPIRIT Smartphone describing what to expect from the device.
+# **Contribution guide**
 
 **[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
 The starting point for those willing to contribute to the project.
 
-**[DIY build guide]()** *coming soon*
-A step by step guide to build the device yourself!
-
-**[Repair guide]()** *coming soon*
-A step by step troubleshooting and repair guide!
-
-**[Frequently Asked Questions]()**
-Notable questions and facts about SPIRIT.
-
-# 2 Our community
+# **Our community**
 
 **[Discord](discord.gg/zBG4KdHJWx)**
 
@@ -65,7 +60,7 @@ Notable questions and facts about SPIRIT.
 
 **[V Electronics Patreon](https://www.patreon.com/VElectronics)**
 
-# 3 Wiki interactions
+# **Wiki interactions**
 
 **[Contributing to the wiki]()**
 The starting point for those willing to contribute to the wiki.
