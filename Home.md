@@ -1,7 +1,9 @@
 **Welcome to the SPIRIT wiki!!!**
 
-<details open>
-    <summary><span style="font-size:1.25em; font-weight:bold;">Table of Contents</span></summary>
+<!-- <details open> -->
+<!--     <summary><span style="font-size:1.25em; font-weight:bold;">Table of contents )</span></summary> -->
+
+# **Table of contents**
 
 # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
@@ -25,30 +27,27 @@
 
 # 3. [Software and operating system](https://github.com/barbarjan/SPIRIT#software-and-operating-system)
 
-# 4. [DIY build guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
+# 4. [Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)
 
-# 5. [DIY repair guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
+# 5. [DIY build guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
 
-# 6. [Parts list](https://github.com/barbarjan/SPIRIT#parts-list)
+# 6. [DIY repair guide](https://github.com/barbarjan/SPIRIT#diy-build-guide) *coming soon*
 
-# 7. [Cost](https://github.com/barbarjan/SPIRIT#cost)
+# 7. [Parts list](https://github.com/barbarjan/SPIRIT#parts-list)
 
-# 8. [Ethical and environmental concerns](https://github.com/barbarjan/SPIRIT#ethical-and-environmental-concerns)
+# 8. [Cost](https://github.com/barbarjan/SPIRIT#cost)
 
-# 9. [Compliance and legality](https://github.com/barbarjan/SPIRIT#compliance-and-legality)
+# 9. [Ethical and environmental concerns](https://github.com/barbarjan/SPIRIT#ethical-and-environmental-concerns)
 
-# 10. [Frequently Asked Questions]()
+# 10. [Compliance and legality](https://github.com/barbarjan/SPIRIT#compliance-and-legality)
 
-# 11. [External resources](https://github.com/barbarjan/SPIRIT#resources)
+# 11. [Community]()
 
-</details>
+# 12. [Wiki contribution guide](https://github.com/V3lectronics/SPIRIT/wiki/Wiki-contribution-guide)
 
-# **Contribution guide**
+# 12. [Frequently Asked Questions]()
 
-**[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
-The starting point for those willing to contribute to the project.
-
-# **Our community**
+# 13. [External resources](https://github.com/barbarjan/SPIRIT#resources)
 
 **[Discord](discord.gg/zBG4KdHJWx)**
 
