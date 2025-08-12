@@ -1,9 +1,7 @@
 **Welcome to the SPIRIT wiki!!!**
 
 <details open>
-<summary> 
-# **Table of Contents**
-</summary>
+    <summary><span style="font-size:1.25em; font-weight:bold;">Table of Contents</span></summary>
 
 # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
