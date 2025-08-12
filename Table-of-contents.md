@@ -1,24 +1,26 @@
 # Contents:
-1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
-    1.1. [SoM (Compute Module)]()
+# 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
-        1.1.1 [RPi Compute Module 5 variants]()
+##   1.1. [SoM (Compute Module)]()
 
-        1.1.2 [RPi Compute Module 5 limitations]()
+###       1.1.1 [RPi Compute Module 5 variants]()
 
-    1.2. [CPU]()
+###      1.1.2 [RPi Compute Module 5 limitations]()
 
-    1.3. [RAM]()
+##  1.2. [CPU]()
 
-    1.4. [Storage]()
+##   1.3. [RAM]()
 
-    1.5. [Connectivity (IO)]()
+##   1.4. [Storage]()
 
-    1.6. screen battery etc. etc.
+##   1.5. [Connectivity (IO)]()
 
-2. [Hardware & electronics](https://github.com/barbarjan/SPIRIT#hardware-and-electronics)
-    1.1 [Motherboard]()
+##   1.6. screen battery etc. etc.
+
+# 2. [Hardware & electronics](https://github.com/barbarjan/SPIRIT#hardware-and-electronics)
+
+##    1.1 [Motherboard]()
 
 3. [Software And Operating System](https://github.com/barbarjan/SPIRIT#software-and-operating-system)
 
