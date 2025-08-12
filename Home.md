@@ -1,9 +1,9 @@
-**Welcome to the SPIRIT wiki: Your source for SPIRIT documentation.**
-
-# **Table of contents**
+**Welcome to the SPIRIT wiki!!!**
 
 <details open>
-<summary>Table of Contents</summary>
+<summary> 
+# **Table of Contents**
+</summary>
 
 # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT#general-specifications)
 
