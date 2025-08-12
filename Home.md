@@ -5,8 +5,6 @@
 > [!NOTE]
 > This is a work in progress!
 
----
-
 # 1 Information about the project
 
 **[SPIRIT overview & technical specs]()**
