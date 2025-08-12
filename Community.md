@@ -1,4 +1,4 @@
-### **[Discord](discord.gg/zBG4KdHJWx)**
+### **[Discord](https://discord.com/invite/zBG4KdHJWx)**
 
 ### **[V Electronics YT](https://www.youtube.com/@V_Electronics)**
 
