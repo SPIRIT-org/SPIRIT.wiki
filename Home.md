@@ -12,6 +12,9 @@
 **[SPIRIT overview & technical specs]()**
 An overview of SPIRIT Smartphone describing what to expect from the device.
 
+**[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
+The starting point for those willing to contribute to the project.
+
 **[DIY build guide]()**
 A step by step guide to build the device yourself!
 
@@ -23,11 +26,7 @@ Notable questions and facts about SPIRIT.
 
 # 2 Our community
 
-**[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
-The starting point for those willing to contribute to the project.
-
 **[Discord](discord.gg/zBG4KdHJWx)**
-Discord server for SPIRIT smartphone discussions and development, people interested in engineering and V Electronics enjoyers.
 
 **[V Electronics YT](https://www.youtube.com/@V_Electronics)**
 
