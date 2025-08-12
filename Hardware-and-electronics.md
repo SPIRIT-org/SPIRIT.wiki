@@ -39,6 +39,24 @@ if you attach long enough wires.
 
 An added benefit is that the user can easily replace an empty battery for a charged one - effectively eliminating the need to wait for the phone to charge. An external battery charger can also be used for unmounted batteries.
 
+# Camera
+
+SPIRIT is compatible with [Arducam](https://www.arducam.com/) cameras e.g. the [64 MP Hawkeye](https://www.arducam.com/64mp-ultra-high-res-camera-raspberry-pi/) or the more affordable [16 MP Autofocus](https://www.arducam.com/16mp-autofocus-camera-for-raspberry-pi/).
+
+The camera module can be completely powered off by the user using a physical switch.
+
+Below are the stats for the Hawkeye:
+
+| Name    | Sensor Resolution  | Zoom | Field Of View |
+|---------|-----------------|-----|---------------|
+|Pi Hawk-eye| 64MP (9152 x 6944 pixels) |  10x (digital) | 84 degrees |
+
+Sensor: 1/1.7" stacked CMOS image sensor, 0.8 μm pixel size Lens: f/1.8 aperture, 8 cm–∞ focal range, motorised focusing Max Resolution: 9152×6944 stills; 1080p 30 fps video
+
+For more details see the [product page](https://www.arducam.com/64mp-ultra-high-res-camera-raspberry-pi/)
+
+*(For now there is only one camera for simplicity and cost reduction)*
+
 # GSM, GPS Module
 
 [EC25VFA-512-STD](https://www.digikey.com/en/products/detail/quectel/EC25VFA-512-STD/13278151)
