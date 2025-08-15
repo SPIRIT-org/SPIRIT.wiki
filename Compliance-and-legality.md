@@ -1,14 +1,10 @@
 # Radio
 
-- EC25 (GPS/GSM module)
-
-✅ legal 
-
-precertified, can be used in commercial devices
-
-- RPi CM5
-
-✅ legal
+| Component          | Status                                    |
+|-----------------|-------------------------------------------|
+| **EC25 (GPS/GSM module)** | ✅ Legal as it is pre-certified, can be used in commercial devices |
+| **EC25 antennas**          | ❔ Not implemented yet, not researched yet                     |
+| **RPi CM5**                | ✅ Legal                                                       |
 
 # Rohs
 _Coming soon!!!_
@@ -17,4 +13,7 @@ _Coming soon!!!_
 _Coming soon!!!_
 
 # CE
+_Coming soon!!!_
+
+# ESD protection
 _Coming soon!!!_
