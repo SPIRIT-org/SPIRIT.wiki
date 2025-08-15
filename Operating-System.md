@@ -1,5 +1,4 @@
-# Operating System
-
+# OS list
 Once the hardware platform is functional it will be time to test various operating
 systems as well as explore the possibility of developing one based on Debian.
 
