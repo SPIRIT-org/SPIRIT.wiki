@@ -8,6 +8,8 @@
 3. **[Software and operating System](https://github.com/V3lectronics/SPIRIT/wiki/Operating-system)**
 6. **[Wiki contribution guide](https://github.com/V3lectronics/SPIRIT/wiki/Wiki-contribution-guide)**
 
+<small>All other pages are ordered alphabetically in the "Pages" tab. </small>
+
 <!-- # **Table of contents** -->
 <!---->
 <!-- # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT/wiki/Overview-technical-specs.md) -->
