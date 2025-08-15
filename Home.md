@@ -2,6 +2,12 @@
     <img src="https://github.com/user-attachments/assets/60e87523-02cf-482b-8433-5f611e48ca2d" width="40%">
 </p>
 
+### Quick links
+1. **[Technical specifications](https://github.com/V3lectronics/SPIRIT/wiki/Overview-technical-specs)**
+2. **[Hardware and electronics](https://github.com/V3lectronics/SPIRIT/wiki/Hardware-and-electronics)**
+3. **[Software and operating System](https://github.com/V3lectronics/SPIRIT/wiki/Operating-system)**
+6. **[Wiki contribution guide guide](https://github.com/V3lectronics/SPIRIT/wiki/Wiki-contribution-guide)**
+
 <!-- # **Table of contents** -->
 <!---->
 <!-- # 1. [Overview & technical specs](https://github.com/barbarjan/SPIRIT/wiki/Overview-technical-specs.md) -->
