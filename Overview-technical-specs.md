@@ -7,7 +7,7 @@
 | Connectivity (IO)  | 1 x USB C 3.2 (iPhone 16 is USB 2.0 for comparison)                                                             |
 |                    | 2.4 GHz, 5.0 GHz WiFi                                                                                            |
 |                    | Bluetooth 5                                                                                                      |
-|                    | GSM                                                                                                             |
+|                    | GSM (physical SIM)                                                                                                    |
 |                    | GPS                                                                                                             |
 | Screen             | 5.5" Capacitive Touch TFT Display, 720x1280 pixels                                                              |
 | Battery            | Capacity: 3500mAh, Lithium Polymer, 3.7V; Swappable for instant recharge                                         |
