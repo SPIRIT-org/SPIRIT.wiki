@@ -6,6 +6,7 @@ Below is a collection of alternative *systems on chips* and *systems on modules*
 | :-- | :-- |
 | Radxa Zero | [Product page](https://radxa.com/products/zeros/zero/) |
 | Orange Pi CM 5 | [Product page](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-CM5.html) |
+| iCore-3588Q 8K AI | [Product page](https://www.firefly.store/collections/system-on-modules/products/icore-3588q-8k-ai-core-board) |
 
 # Systems on Chips (SoCs)
 
