@@ -11,6 +11,7 @@ List of operating systems to test/research:
 | ~~Graphene~~ (too harsh requirements see      | ~~https://grapheneos.org/features~~      |
 | Android        | https://www.android.com/      |
 | PostmarketOS   | https://postmarketos.org/      |
-| Fedora KDE Plasma Mobile | https://fedoraproject.org/spins/kde-mobile|
-| /e/OS | https://e.foundation/e-os/ |
+| Fedora KDE Plasma Mobile | https://fedoraproject.org/spins/kde-mobile |
+| eOS | https://e.foundation/e-os/ |
+
 Additionally, The Yocto Project has been suggested (not an OS) https://www.yoctoproject.org/
