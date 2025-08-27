@@ -24,11 +24,9 @@ flowchart
 
 ```
 
-<div style="display: flex; justify-content: space-between; width: 70%; margin: 0 auto;">
-  <div><span style="color:#baf5bb">■</span> done</div>
-  <div><span style="color:#ededbb">■</span> doing</div>
-  <div><span style="color:#d1d1d1">■</span> untouched</div>
-</div>
+✅ done 🟨 doing ⬜ untouched
+
+
 
 ## Designing Process
 
@@ -38,7 +36,7 @@ You probably wonder where and how we create the model. We use Onshape as our CAD
 
 ### View Progress
 
-To see where we're at you can access the [Public Project at Onshape.](example.com)
+To see where we're at you can access the [Public Project at Onshape.](https://cad.onshape.com/documents/4e52c2512b67af09635f94b3/w/56ef775ef64c6c9cfce93a1f/e/4e6df7991d5269c6c76f6984)
 
 To view it you **need** an Onshape Account (but the free plan is enough).
 
