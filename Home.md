@@ -3,7 +3,7 @@
 </p>
 
 ### Common:
-0. **[Project goals](https://github.com/V3lectronics/SPIRIT/wiki/Project-goals)
+0. **[Project goals](https://github.com/V3lectronics/SPIRIT/wiki/Project-goals)**
 1. **[Technical specifications](https://github.com/V3lectronics/SPIRIT/wiki/Overview-technical-specs)**
 2. **[Hardware and electronics](https://github.com/V3lectronics/SPIRIT/wiki/Hardware-and-electronics)**
 3. **[Software and operating System](https://github.com/V3lectronics/SPIRIT/wiki/Operating-system)**
