@@ -59,7 +59,8 @@ For more details see the [product page](https://www.arducam.com/64mp-ultra-high-
 
 # GSM, GPS Module
 
-~~[EC25VFA-512-STD](https://www.digikey.com/en/products/detail/quectel/EC25VFA-512-STD/13278151)~~
+~~[EC25VFA-512-STD](https://www.digikey.com/en/products/detail/quectel/EC25VFA-512-STD/13278151)~~ (old option)
+
 [EG25GGB-256-SGNS](https://www.digikey.pl/en/products/detail/quectel/EG25GGB-256-SGNS/21272668)
 
 Can be completely powered off by the user using a physical switch. The EG25 is also used by the [PinePhone](https://pine64.org/devices/pinephone/) project.
@@ -81,7 +82,7 @@ area of 8x8mm. It is rated for 10 million finger placements and can store up to
 False acceptance rate: 1/500k (per finger)
 False rejection rate: 1.4-3.5 %
 
-USB C 3.0
+# USB C 3.0
 
 [CX90MW9-24P1](https://www.digikey.de/en/products/detail/hirose-electric-co-ltd/CX90MW9-24P1/22607398?s=N4IgTCBcDaIMIA0CcAGAsgdSQWjAFgAUBGEAXQF8g)
 
