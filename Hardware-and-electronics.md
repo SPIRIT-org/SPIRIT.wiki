@@ -59,10 +59,10 @@ For more details see the [product page](https://www.arducam.com/64mp-ultra-high-
 
 # GSM, GPS Module
 
-[EC25VFA-512-STD](https://www.digikey.com/en/products/detail/quectel/EC25VFA-512-STD/13278151)
+~~[EC25VFA-512-STD](https://www.digikey.com/en/products/detail/quectel/EC25VFA-512-STD/13278151)~~
+[EG25GGB-256-SGNS](https://www.digikey.pl/en/products/detail/quectel/EG25GGB-256-SGNS/21272668)
 
-Can be completely powered off by the user using a physical switch.
-Cellular, Navigation BeiDou, EDGE, Galileo, GLONASS, GPS, GNSS, LTE Transceiver Module 1.561GHz, 1.575GHz, 1.602GHz
+Can be completely powered off by the user using a physical switch. The EG25 is also used by the [PinePhone](https://pine64.org/devices/pinephone/) project.
 
 # Speakers
 
@@ -80,6 +80,12 @@ area of 8x8mm. It is rated for 10 million finger placements and can store up to
 
 False acceptance rate: 1/500k (per finger)
 False rejection rate: 1.4-3.5 %
+
+USB C 3.0
+
+[CX90MW9-24P1](https://www.digikey.de/en/products/detail/hirose-electric-co-ltd/CX90MW9-24P1/22607398?s=N4IgTCBcDaIMIA0CcAGAsgdSQWjAFgAUBGEAXQF8g)
+
+The connector offers ingress protection and support for USB 4.0. (RPi CM5 is limited to 3.0). 
 
 # Headphone Jack
 
@@ -125,7 +131,6 @@ protect their privacy without having to trust software.
 | 2|GPS/GSM EC25 chip |
 | 3|Camera |
 | 4|Battery |
-
 
 *will possibly add a SIM card switch*
 
