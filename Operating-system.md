@@ -1,12 +1,18 @@
-# Under development by community members
-
-### Meta
-
-https://github.com/tym2k1/meta-spirit
+# Under development
+(Alphabetically ordered)
 
 ### Atlas
 
-https://github.com/atlaslinux/atlas
+An independently-developed Linux distro, where each component is made by us. No GNU!
+
+https://github.com/atlaslinux/atlas 
+
+### Meta
+
+Yocto-based hardware enablement layer for Linux on the SPIRIT phone
+
+https://github.com/tym2k1/meta-spirit 
+
 
 # List of suggested operating systems
 
@@ -14,7 +20,7 @@ https://github.com/atlaslinux/atlas
 |----------------|-----------|
 | Ubuntu Touch   | https://ubuntu-touch.io/     |
 | Lineage        | https://lineageos.org/    |
-| ~~Graphene~~ (too harsh requirements see      | ~~https://grapheneos.org/features~~      |
+| ~~Graphene~~ (too harsh requirements)      | ~~https://grapheneos.org/features~~      |
 | Android        | https://www.android.com/      |
 | PostmarketOS   | https://postmarketos.org/      |
 | Fedora KDE Plasma Mobile | https://fedoraproject.org/spins/kde-mobile |
