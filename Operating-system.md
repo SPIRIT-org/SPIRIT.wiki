@@ -1,8 +1,14 @@
-# List
-Once the hardware platform is functional it will be time to test various operating
-systems as well as explore the possibility of developing one based on Debian 12/13.
+# Under development by community members
 
-List of operating systems to test/research:
+### Meta
+
+https://github.com/tym2k1/meta-spirit
+
+### Atlas
+
+https://github.com/atlaslinux/atlas
+
+# List of suggested operating systems
 
 | Name           | Website |
 |----------------|-----------|
