@@ -4,7 +4,7 @@
 | CPU                | Broadcom BCM2712 64-bit 2.4 GHz, 4 cores with 4 threads                                                         |
 | RAM                | 2GB / 4GB / 8GB / 16GB LPDDR4                                                                                   |
 | Storage            | 16GB / 32GB / 64GB eMMC                                                                                        |
-| Connectivity (IO)  | 1 x USB C 3.2 (iPhone 16 is USB 2.0 for comparison)                                                             |
+| Connectivity (IO)  | 1 x USB C 3.2 (iPhone 17 is USB 2.0 for comparison)                                                             |
 |                    | 2.4 GHz, 5.0 GHz WiFi                                                                                            |
 |                    | Bluetooth 5                                                                                                      |
 |                    | GSM (physical SIM)                                                                                                    |
@@ -14,7 +14,7 @@
 |                    | Can be replaced without soldering                                                                            |
 |                    | Can be powered off by physical switch                                                                    |
 | Dimensions         | Chassis: *work in progress, see [issue](https://github.com/V3lectronics/SPIRIT/issues/13)*
-|                    | PCB: 80mm x 150mm                                                                                                |
+|                    | PCB: 82mm x 155mm                                                                                                |
 |                    | Total thickness: estimated 12.3mm (excluding camera lens protrusion)                                                    |
 |                    | Thickness components: Battery 7.8mm, Screen 3.9mm, Chassis & PCB unknown                                        |
 | Camera             | Compatible with [Arducam](https://www.arducam.com/) cameras (e.g. [64 MP Hawkeye](https://www.arducam.com/64mp-ultra-high-res-camera-raspberry-pi/) or the more affordable [16 MP Autofocus](https://www.arducam.com/16mp-autofocus-camera-for-raspberry-pi/))                                               |
