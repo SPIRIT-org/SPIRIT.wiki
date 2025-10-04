@@ -1,11 +1,11 @@
 # Structure
 This article is separated into sections just like the schematic: 
-- [Charger BQ25792](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#Charger-BQ25792)
-- [3.3V and 1.8V rails TPS650250](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#3.3V-and-1.8V-rails-TPS650250)
-- [Battery connector](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#Battery-connector)
-- [Privacy switches](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#Privacy-switches)
-- [5V rail MP3429GL](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#5V-rail-MP3429GL)
-- [22V LCD rail AP3032KTR](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#22V-LCD-rail-AP3032KTR)
+- [Charger BQ25792](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#charger-bq25792)
+- [3.3V and 1.8V rails TPS650250](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#18v-and-33v-rails-tps650250)
+- [Battery connector](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#battery-connector)
+- [Privacy switches](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#privacy-switches)
+- [5V rail MP3429GL](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#5v-6a-rail-mp3429gl)
+- [22V LCD rail AP3032KTR](https://github.com/V3lectronics/SPIRIT/wiki/Power-documentation#lcd-22v-14a-rail-ap3032ktr)
 
 You can view the schematics by downloading the `power.kicad_sch` file from the repository and opening it in KiCad.
 
