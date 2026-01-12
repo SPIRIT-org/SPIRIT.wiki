@@ -1,0 +1,1 @@
+_wiki licensed under CC BY-SA 4.0. Attribution required, see [license info](https://github.com/V3lectronics/SPIRIT?tab=License-1-ov-file#licensing-structure)_
