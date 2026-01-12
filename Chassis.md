@@ -1,6 +1,6 @@
 ## Roadmap
 
-The Plan is to first create a base model of which we branch out all the variants of the chassis. The following Flowchart illustrates that:
+The plan is to first create a base model of which we branch out all the variants of the chassis. The following flowchart illustrates that:
 
 ```mermaid
 flowchart
@@ -32,7 +32,7 @@ flowchart
 
 ### CAD Software
 
-You probably wonder where and how we create the model. We use Onshape as our CAD Program of choice because it makes collaboration really easy.
+We use Onshape as our CAD Program because it makes collaboration really easy.
 
 ### View Progress
 
@@ -44,3 +44,4 @@ To view it you **need** an Onshape Account (but the free plan is enough).
 [_coming soon..._]
 
 Written by @MavLeague
+Edited by @v_electronics
