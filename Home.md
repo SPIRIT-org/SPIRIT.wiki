@@ -2,7 +2,7 @@
     <img src="https://github.com/user-attachments/assets/60e87523-02cf-482b-8433-5f611e48ca2d" width="40%">
 </p>
 
-### Common:
+### Common pages
 0. **[Project goals](https://github.com/V3lectronics/SPIRIT/wiki/Project-goals)**
 1. **[Technical specifications](https://github.com/V3lectronics/SPIRIT/wiki/Overview-technical-specs)**
 2. **[Hardware and electronics](https://github.com/V3lectronics/SPIRIT/wiki/Hardware-and-electronics)**
