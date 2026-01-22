@@ -1,42 +1,3 @@
-# Voicechat summary 2026-01-08
-- Olive is an industrial/technical designer (based)
-- Sourcing protective glass is a problem. Found gorilla glass stock ~300x300mm ($100) https://www.mcmaster.com/4205N18/
-- Gorilla glass standardized? (no) Find alternatives
-- 3d print jig for gorilla glass grinding 
-- Use existing glass protectors with adhesives. 
-- "Parts passports", provide document for users stating source and info about all components
-- Rethink some chassis stuff, 3d renders (mav & oil)
-- Save chassis versions as it progresses
-- Processor bump chamfer now fits your finger comfortaly!!!
-- Effect lenses, e.g. fish-eye
-
-- TODO: make design brief for chassis (and also potentially motherboard other subsystems)
-- Post it on the wiki
-
-- Connecting the screen (TOP055FHDTOOCTP01) to the frame is a lil' problem. Olive found a solution
-- Olive made a design inspiration Pinterest board https://pin.it/1S6aAGIii
-- PHA bioplastic, hydrophobic, foodsafe, biodegradable  filament (literal bacteria lol) can be used for the chassis
-- **Weekly voicechat meatings (extremely good idea) thursday 19:30 GMT+1**
-
-
-# Voicechat 2026-01-15
-- New popup camera concept presented
-- Is screen standardized? Not a problem because the models are parametric
-- Disconnectable wireless camera concept??? Perhaps make it as an addon.
-- Addon pogo pins need to be on the side probably
-- Mount addons into rails with latches? Screws?
-- Multiple versions released e.g. no addon connector version, rail version, magnetic addons version etc.
-- Brass, bronze or other cool metal buttons can be made for fun
-- Threaded inserts or custom Mavleague screw
-- Open source laptop / tablet https://source.mnt.re/explore/projects/starred
-- Adapt to MNT ecosystem
-- Use one gpio for all buttons, resistor encoding / I2C
-- Potential problem: submodules need to react gracefully to power disconnect. Needs to be tested. Can be fixed with a coprocessor.
-- Coprocessor can provide deep sleep/hibernation functionality. "Fake off" function.
-- TODO test if camera can be powercycled without rebooting OS
-
-
-
 # Voicechat 2026-01-22
 ##### Nema PR 86
 [link](https://github.com/V3lectronics/SPIRIT/pull/86)
@@ -74,3 +35,45 @@ Ignore hinge mechanism for now as it is low priority
 Would be nice to form independent teams
 
 Perhaps we could have voicechat at different times so people from other time zones/lifestyles can join
+
+
+
+# Voicechat 2026-01-15
+- New popup camera concept presented
+- Is screen standardized? Not a problem because the models are parametric
+- Disconnectable wireless camera concept??? Perhaps make it as an addon.
+- Addon pogo pins need to be on the side probably
+- Mount addons into rails with latches? Screws?
+- Multiple versions released e.g. no addon connector version, rail version, magnetic addons version etc.
+- Brass, bronze or other cool metal buttons can be made for fun
+- Threaded inserts or custom Mavleague screw
+- Open source laptop / tablet https://source.mnt.re/explore/projects/starred
+- Adapt to MNT ecosystem
+- Use one gpio for all buttons, resistor encoding / I2C
+- Potential problem: submodules need to react gracefully to power disconnect. Needs to be tested. Can be fixed with a coprocessor.
+- Coprocessor can provide deep sleep/hibernation functionality. "Fake off" function.
+- TODO test if camera can be powercycled without rebooting OS
+
+
+
+# Voicechat summary 2026-01-08
+- Olive is an industrial/technical designer (based)
+- Sourcing protective glass is a problem. Found gorilla glass stock ~300x300mm ($100) https://www.mcmaster.com/4205N18/
+- Gorilla glass standardized? (no) Find alternatives
+- 3d print jig for gorilla glass grinding 
+- Use existing glass protectors with adhesives. 
+- "Parts passports", provide document for users stating source and info about all components
+- Rethink some chassis stuff, 3d renders (mav & oil)
+- Save chassis versions as it progresses
+- Processor bump chamfer now fits your finger comfortaly!!!
+- Effect lenses, e.g. fish-eye
+
+- TODO: make design brief for chassis (and also potentially motherboard other subsystems)
+- Post it on the wiki
+
+- Connecting the screen (TOP055FHDTOOCTP01) to the frame is a lil' problem. Olive found a solution
+- Olive made a design inspiration Pinterest board https://pin.it/1S6aAGIii
+- PHA bioplastic, hydrophobic, foodsafe, biodegradable  filament (literal bacteria lol) can be used for the chassis
+- **Weekly voicechat meatings (extremely good idea) thursday 19:30 GMT+1**
+
+
