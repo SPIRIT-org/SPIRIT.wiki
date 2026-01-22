@@ -1,0 +1,76 @@
+# Voicechat summary 2026-01-08
+- Olive is an industrial/technical designer (based)
+- Sourcing protective glass is a problem. Found gorilla glass stock ~300x300mm ($100) https://www.mcmaster.com/4205N18/
+- Gorilla glass standardized? (no) Find alternatives
+- 3d print jig for gorilla glass grinding 
+- Use existing glass protectors with adhesives. 
+- "Parts passports", provide document for users stating source and info about all components
+- Rethink some chassis stuff, 3d renders (mav & oil)
+- Save chassis versions as it progresses
+- Processor bump chamfer now fits your finger comfortaly!!!
+- Effect lenses, e.g. fish-eye
+
+- TODO: make design brief for chassis (and also potentially motherboard other subsystems)
+- Post it on the wiki
+
+- Connecting the screen (TOP055FHDTOOCTP01) to the frame is a lil' problem. Olive found a solution
+- Olive made a design inspiration Pinterest board https://pin.it/1S6aAGIii
+- PHA bioplastic, hydrophobic, foodsafe, biodegradable  filament (literal bacteria lol) can be used for the chassis
+- **Weekly voicechat meatings (extremely good idea) thursday 19:30 GMT+1**
+
+
+# Voicechat 2026-01-15
+- New popup camera concept presented
+- Is screen standardized? Not a problem because the models are parametric
+- Disconnectable wireless camera concept??? Perhaps make it as an addon.
+- Addon pogo pins need to be on the side probably
+- Mount addons into rails with latches? Screws?
+- Multiple versions released e.g. no addon connector version, rail version, magnetic addons version etc.
+- Brass, bronze or other cool metal buttons can be made for fun
+- Threaded inserts or custom Mavleague screw
+- Open source laptop / tablet https://source.mnt.re/explore/projects/starred
+- Adapt to MNT ecosystem
+- Use one gpio for all buttons, resistor encoding / I2C
+- Potential problem: submodules need to react gracefully to power disconnect. Needs to be tested. Can be fixed with a coprocessor.
+- Coprocessor can provide deep sleep/hibernation functionality. "Fake off" function.
+- TODO test if camera can be powercycled without rebooting OS
+
+
+
+# Voicechat 2026-01-22
+##### Nema PR 86
+[link](https://github.com/V3lectronics/SPIRIT/pull/86)
+
+TODO Simulate buttons encoding system with low quality resistors and check if all combinations are readable by the GPIO. Falstad can be used.
+
+TODO add symbols, footprints, models as per contrib guide
+
+[new LED driver suggestion](https://www.digikey.com/en/products/detail/texas-instruments/LM3642TLE-NOPB/3727245)
+
+[LED driver files](https://www.digikey.com/en/models/3727245?tab=ultralibrarian)
+
+New much more powerful LED has been suggested, no link provided yet
+
+> V: my take on this:
+> I think it makes more sense to leave the LED situation as is i.e. use the smaller LED and use the current MOSFET driver along with optional PWM to change the brightness. PWN can also solve the potential heat issue in my opinion.
+> Old LED heat dissipation assuming 40% efficiency
+> $\large \displaystyle P=0.6 \cdot 3.3V \cdot 0.350A = 0.63$ W
+> $\large \displaystyle \implies$ probably no heat issue
+
+##### Electronics
+Found eda files for new power driver, pasted .zip in chat
+
+Instead of shutting down the camera consider disabling it pulling pin 11 on the connector down with a switch. This is cheaper and solves the camera rediscovery issue, caused by full camera reboot  
+
+PMIC EN pin and others in that corner of the cm5 connector are potentially very useful, research should be done.
+
+[pr 84 ](https://github.com/V3lectronics/SPIRIT/pull/84) will probably be rejected however it points out some potential problems. We didin't analyze it fully
+
+##### Other
+Cool cnc mill (:::
+
+Ignore hinge mechanism for now as it is low priority
+
+Would be nice to form independent teams
+
+Perhaps we could have voicechat at different times so people from other time zones/lifestyles can join
