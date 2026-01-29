@@ -1,3 +1,18 @@
+# Voicechat summary 2026-01-29
+- Congratulations!!! We have been mentioned in 2 articles this month!!! Jeff Geerling commented on the article on [hackaday](https://hackaday.com/2026/01/27/pi-compute-module-powers-fully-open-smartphone/).
+- USB C footrprint bugged, no big deal, easy to fix
+- 35mm jack 3D model problem
+- 2 meetings per week idea
+- TODO vote for a time and set new weekly meeting for american contributors
+- TODO update wiki
+- TODO similar projects wiki by tymk
+- pibrick can be used for inspiration https://amarullz.com/2025/07/16/pibrick-a-building-block-for-handheld-computing/
+- Engineer finished power, will be reviewed and merged next week (!!!).
+- TODO fix spirit symbols lib throwing erros, probably just delete it. SPIRIT-symbols is the new library
+- TODO check if there's 2 symbols for MP3429 and fix. Check if deleting standalone symbol doesn't break anything.
+
+
+
 # Voicechat 2026-01-22
 ##### Nema PR 86
 [link](https://github.com/V3lectronics/SPIRIT/pull/86)
