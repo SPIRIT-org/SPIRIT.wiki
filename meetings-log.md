@@ -1,3 +1,34 @@
+# Voicechat summary 2026-02-05
+- This note is intended for American team to read later
+- New PMIC PR by Engineer merged
+- Better flowchart by w-w using mermaid, draw.io or something else. Come back to the subject next week.
+
+**NOTES FOR AMERICAN TEAM 💙**
+
+Dear americans:
+
+- GDabomination please export the 3,5mm jack 3D model you made last time as .step and make a PR adding it to the `SPIRIT/EDA-kicad/component-libs/SPIRIT-3D-models` directory. Please replace the old one and make sure the filenames are 100% identical. Please tell Mavleauge from chassis team when it is ready so he can fix the onshape project error. Thank you!
+
+- We are looking for contributors for the Audio and GPSGSM schematics. (One person per schematic). Both of these schematics are high priority and they should be present in prototype 1 of SPIRIT. If there are any volunteers please ping V on discord. All major components are already chosen.
+	[audio issue](https://github.com/V3lectronics/SPIRIT/issues/19)
+	[GPSGSM issue](https://github.com/V3lectronics/SPIRIT/issues/18)
+
+- Additionally a smart standard for external addons needs to be brainstormed and invented. I opened [an issue](https://github.com/V3lectronics/SPIRIT/issues/88) with a brief description. In the past magnetic pogo pins have been proposed.
+
+**TODO list for V**
+- Continue reviewing the power schematic
+- Delete old spirit symbols in favor of components
+- Delete library merger
+- Delete/fix in `EDA-kicad/design-block-lib-table`
+	 `(lib (name "SPIRIT-symbol-libs")(type "KiCad")(uri "${KIPRJMOD}/component-libs/SPIRIT-symbol-libs")(options "")(descr ""))`
+- VRTC capacitor change to 4.7 uF
+- Fuse between Battery and BQ, consider resetable fuse
+- In contrib guide mention "good first issues"
+- Start routing power section PCB
+- If no one wants to volunteer for GPS GSM or audio make an announcement on Discord/YT
+
+
+
 # Voicechat summary 2026-01-29
 - Congratulations!!! We have been mentioned in 2 articles this month!!! Jeff Geerling commented on the article on [hackaday](https://hackaday.com/2026/01/27/pi-compute-module-powers-fully-open-smartphone/).
 - USB C footrprint bugged, no big deal, easy to fix
