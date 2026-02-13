@@ -4,12 +4,12 @@
 | CPU                | Broadcom BCM2712 64-bit 2.4 GHz, 4 cores with 4 threads                                                         |
 | RAM                | 2GB / 4GB / 8GB / 16GB LPDDR4                                                                                   |
 | Storage            | 16GB / 32GB / 64GB eMMC                                                                                        |
-| Connectivity (IO)  | 1 x USB C 3.2 (iPhone 17 is USB 2.0 for comparison)                                                             |
+| Connectivity (IO)  | 1 x USB C 3.0                                                           |
 |                    | 2.4 GHz, 5.0 GHz WiFi                                                                                            |
 |                    | Bluetooth 5                                                                                                      |
 |                    | GSM (physical SIM)                                                                                                    |
 |                    | GPS                                                                                                             |
-| Screen             | 5.5" Capacitive Touch TFT Display, 720x1280 pixels                                                              |
+| Screen             | 5.5" 1920x1080 OLED                                                               |
 | Battery            | Capacity: 3500mAh, Lithium Polymer, 3.7V; Swappable for instant recharge                                         |
 |                    | Can be replaced without soldering                                                                            |
 |                    | Can be powered off by physical switch                                                                    |

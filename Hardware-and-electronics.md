@@ -20,12 +20,11 @@ It interfaces between the Compute Module and the rest of the electronics.
 
 # Touchscreen
 
-[RK055HDMIPI4MA0](https://www.digikey.com/en/products/detail/nxp-usa-inc/RK055HDMIPI4MA0/16274141)
+~[RK055HDMIPI4MA0](https://www.digikey.com/en/products/detail/nxp-usa-inc/RK055HDMIPI4MA0/16274141)~
 
-Capacitive LCD Display TFT MIPI 
-Dimensions: 5.5" (139.70mm) 1280px x 720px
+[TOP055FHDTOOCTP01](https://github.com/Engineer162/MIPI-to-BTB-40-pin-AMOLED/tree/main/TOP055FHDTOOCTP01/Datasheet)
 
-*will probably change to a better one*
+1920x1080 AMOLED 60Hz
 
 # Replaceable Battery
 
