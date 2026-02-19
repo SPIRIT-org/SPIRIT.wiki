@@ -1,11 +1,4 @@
 # Under development
-(Alphabetically ordered)
-
-### Atlas
-
-An independently-developed Linux distro, where each component is made by us. No GNU!
-
-https://github.com/atlaslinux/atlas 
 
 ### Meta
 
@@ -13,8 +6,13 @@ Yocto-based hardware enablement layer for Linux on the SPIRIT phone
 
 https://github.com/tym2k1/meta-spirit 
 
+### Atlas (discontinued)
 
-# List of suggested operating systems
+~An independently-developed Linux distro, where each component is made by us. No GNU!~
+
+~https://github.com/atlaslinux/atlas~
+
+# List of suggested existing operating systems
 
 | Name           | Website |
 |----------------|-----------|
