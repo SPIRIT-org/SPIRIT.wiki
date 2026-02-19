@@ -1,3 +1,11 @@
+# Voicechat summary 2026-02-19
+- Merged Engineer PR
+- Decided to disconnect RESPWRON
+- [SPIRIT mentioned on adafruit](https://blog.adafruit.com/2026/01/27/an-open-source-smartphone-using-a-raspberry-pi-compute-module-5/) !!!
+- [meta Spirit](https://github.com/tym2k1/meta-spirit/pull/12) Wanderer PR reviewed
+
+
+
 # Voicechat summary 2026-02-05
 - This note is intended for American team to read later
 - New PMIC PR by Engineer merged
