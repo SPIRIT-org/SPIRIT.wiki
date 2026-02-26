@@ -1,3 +1,20 @@
+# Voicechat summary 2026-02-26
+
+- USB C connector broken in 3D model
+- Need to decide which I2C lane for TPS65023B
+- Potentially swap battery connector for a smaller one
+- Top left hole on PCB is misalligned with CM5, offset: X:-0.5 Y: 0.3 (image in audio chat)
+- Flash LED is too low, use a THT LED with longer legs
+- Rectangular LED around camera idea. Could be done as an LED array with difuser. Rejected as too complicated.
+- Rails solution for addon mounting is mid.
+- Simple hex screws for mounting addons, use the step at the bottom of the phone for alligment
+
+Driver info:
+- Using I2C0 for PMIC 
+- Using MIPI1 for Screen
+
+
+
 # Voicechat summary 2026-02-19
 - Merged Engineer PR
 - Decided to disconnect RESPWRON
