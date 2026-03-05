@@ -1,3 +1,18 @@
+# Voicechat summary 2026-03-05
+- Driver team progress
+- Power section schematics need double check, seems complete
+- LCSC BOM reading problem probably caused by "$\mu$" solution: just use MPNs, and if some fail or are unavailable just do it by hand. Engineer tested this and it's fine. (This should be fixed in the symbols itself in the future)
+- Engineer did phd level screen research
+- Updated PCB layers descriptions
+
+V's TODO:
+- [ ] Research and decide on physical stackup
+- [ ] Recalculate trace thickness for main power rails in Octave in `/math`
+- [ ] Start routing the power PCB
+- [ ] CM5 connectors should not be DNP, include them in power PCB
+
+
+
 # Voicechat summary 2026-02-26
 
 - USB C connector broken in 3D model
