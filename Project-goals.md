@@ -1,5 +1,5 @@
 Design and produce a smartphone that will be:
-- repairable, and modifiable.
+- reliable, repairable, and modifiable.
 - publicly documented, 100% open source and not owned by a private company or any other single entity.
 - easy to use and assemble for non-technical people.
 - suitable for daily use and user friendly.
