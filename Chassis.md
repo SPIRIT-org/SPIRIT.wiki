@@ -1,3 +1,7 @@
+## Design board
+
+[This Miro board](https://miro.com/app/board/uXjVG6N9M8w=/?share_link_id=54610004272) contains some of the topics concerning chassis development.
+
 ## Roadmap
 
 The plan is to first create a base model of which we branch out all the variants of the chassis. The following flowchart illustrates that:
