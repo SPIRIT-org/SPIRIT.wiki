@@ -1,3 +1,21 @@
+# Voicechat summary 2026-03-19
+- Merged PCB layout change from Engineer
+- Merged audio schematic by Engineer
+- Fingerprint scanner driver issue
+- Discussed weird pinephone schematics
+- Got EG25 hardware design doc
+- Created SPIRIT-org github organization
+
+
+V todo list:
+- [ ] Swap 3.3V to 1.8V in mic privacy switch
+- [ ] Route pwr 
+- [ ] Review/find reviewer for audio
+- [ ] Fix USB C footprint, move board cutout from footprint to main PCB 
+- [ ] Automate populating value and tolerance fields of components with python 
+
+
+
 # Voicechat summary 2026-03-05
 - Driver team progress
 - Power section schematics need double check, seems complete
