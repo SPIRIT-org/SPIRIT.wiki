@@ -1,3 +1,18 @@
+# Voicechat summary 2026-03-26
+- Discussed EG25 in context of power saving features and usage.
+- 16:30 GMT0
+- Switch PCM signals between EG25/codec, OR better: use EG25 over USB.
+- Found problems in the pwr layout
+
+TODO for V
+- [ ] Add 4.7k pullups in 0805
+- [ ] Research via diameter impact on pricing with pcbway
+- [ ] Ask pcbway about cost drivers file
+- [ ] Inductor lines should be thicker
+- [ ] Calculate usb diff pair for 72ohm
+
+
+
 # Voicechat summary 2026-03-19
 - Merged PCB layout change from Engineer
 - Merged audio schematic by Engineer
