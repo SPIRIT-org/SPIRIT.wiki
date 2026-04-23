@@ -1,3 +1,18 @@
+# Voicechat summary 2026-04-23
+- Analyzed Librem 5 USB C 3.x implementation
+- Found [MUX](https://www.ti.com/product/HD3SS460) and [choke + ESD protector](https://www.digikey.com/en/products/detail/onsemi/EMI8142MUTAG/5801807)	
+- Found USB 2 MUX with built in ESD TS3USB221AQRSERQ1
+- USE the PG_STAT register of the BQ25792 to drive the USB MUX
+
+
+
+# Voicechat summary 2026-04-09
+- Moved fast signal to outer layer for easier calculation of Z diff
+- Stitching vias
+- Talked about Engi's camsat
+
+
+
 # Voicechat summary 2026-03-26
 - Discussed EG25 in context of power saving features and usage.
 - 16:30 GMT0
