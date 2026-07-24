@@ -1,3 +1,86 @@
+# Voicechat summary 2026-07-23
+
+Mavleague presented new chassis concept renders
+
+Design issues:
+- need to space out privacy switches
+- cnc chassis needs to be separated into multiple parts to be able to fit the PCB into the chassis for assembly
+- TPU gaskets can be used for easy improvement of IP rating
+- battery connector needs to be a standard small JST
+- flash LED needs to be moved
+- 90 degree LED flash diffusor idea
+- data lines switch for USB idea
+
+OliveOil wrote down a chassis development summary doc:
+
+### SPIRIT Phone Project: Design Overview (v0.1)
+
+**Date:** 23/07/2026 
+**Presented by:** OliveOil & MavLeague  
+**Status:** Exploratory / Non-Final  
+
+#### 1. Executive Summary
+This document outlines the first-stage design direction for the SPIRIT Phone chassis. The current vision prioritises a rugged, user-repairable, and modular aesthetic that empowers individual makers. The design is fluid; these renders and concepts are intended to spark feedback and guide prototyping, not to lock in final specifications. Close collaboration between the Chassis and PCB teams is essential moving forward.
+
+#### 2. Core Design Philosophy
+*   **User Repairability:** The device is designed to be easily disassembled by anyone with standard tools. Visible screws are a deliberate choice to signal this capability.
+*   **Modularity:** The chassis consists of three main parts: a central body (frame), a front panel, and a back panel.
+*   **Visual Cohesion:** A consistent language of shapes (circles, squares, and pill shapes) unifies the design.
+*   **Rugged Durability:** The form factor embraces a thickness of ~20–22mm to ensure durability and accommodate internal components, utilizing chamfers and fillets to improve ergonomics.
+
+#### 3. Key Design Decisions
+
+##### 3.1 Chassis Architecture & Materials
+*   **Structure:** Three-part assembly (Front Panel, Middle Frame, Back Panel) fastened with standard Torx screws (likely M2 or M3).
+*   **Manufacturing Strategy (Recommended Hybrid Approach):**
+    *   **Main Frame:** CNC machined aluminum for structural integrity and heat management.
+    *   **Front/Back Panels:** 3D printed using SLS in PA11 (Nylon derived from castor bean oil) for sustainability, complex geometry, and cost-effectiveness for individual makers.
+*   **Fasteners:** Visible countersunk screws. While shown as chrome silver, they can be anodized to match custom color schemes. Rear screws can be used to also attach accessories (e.g., lanyards), inspired by the Nothing CMF Phone.
+
+##### 3.2 Ergonomics & Aesthetics
+*   **Form Factor:** Intentionally rugged with chamfered edges on all panels and screen bezels to create a visual illusion of thinness.
+*   **Colorway:** Current concept features a Black and Yellow accent scheme to emphasize durability and a DIY ethos, though CMF (Color, Material, Finish) is open to change.
+*   **Shape Language:** Pill-shaped cutouts are used for speaker grilles (front) and the flash diffuser (back) to create visual hierarchy and consistency.
+
+##### 3.3 Component Integration
+*   **Heatsink:** A separate, machined piece for the Raspberry Pi Compute Module 5. It slots into the case to maintain fidelity and allow heat radiation. *Note: Current heat sink cutouts size is likely too large and requires tuning.*
+*   **Display:** Mounted to the back of the front panel using foil tape. This eliminates the need for complex extra retaining components for the thin/flimsy screen.
+*   **Camera & Flash:**
+    *   Dedicated cutout for the camera module.
+    *   Flash diffuser made from translucent plastic (Perspex, Polycarbonate, or 3D printed clear PETG) with an opaque filter to diffuse light evenly.
+*   **Buttons:** Power, Volume, and privacy-focused buttons feature accent colors (currently yellow) for distinction.
+
+#### 4. Critical Technical Recommendations
+To improve usability and reduce thickness, the following changes to the PCB design are requested:
+1.  **Battery Connector:** Replace the current screw terminal with a **push-fit connector**. This reduces thickness and simplifies battery removal without tools.
+2.  **SD Card Slot (actually SIM card slot):** Relocate to the edge of the PCB to allow for an easy-access slot for on-the-go storage swapping.
+3.  **Storage Architecture:** Clarification needed on OS storage. Will the OS reside on the removable SD card, or is there onboard storage? If onboard, can users expand storage via a second removable module?
+
+#### 5. Outstanding Questions & Open Items
+The following areas require further research, testing, or team alignment:
+*   **Heatsink Integration:** Should it remain a separate visible unit or be integrated further?
+*   **Flash Diffuser Material:** Final selection between Perspex, Polycarbonate, or PETG.
+*   **Panel Manufacturing:** Final decision on whether front/back panels should be strictly 3D printed or machined.
+*   **CMF Definition:** Finalizing color, material, and finish options beyond the current black/yellow concept.
+*   **PCB Constraints:** Specific dimensions and component placements needed from the PCB team to lock the chassis design.
+
+#### 6. Next Steps & Action Plan
+
+##### Immediate Actions
+*   **Prototyping:** Create 3D printed mock-ups of the current design to test ergonomics and "hand-feel."
+*   **Cross-Team Sync:** Initiate close coordination between Chassis and PCB teams. No design should be locked without mutual agreement, as changes in one directly impact the other.
+*   **Connector Redesign:** Update PCB design to accommodate the push-fit battery connector.
+
+##### Proposed Workflow
+*   **Design Office Hours:** Establish a bi-weekly 1–2 hour sync for design reviews, issue resolution, and task delegation.
+*   **Iterative Testing:** Use physical prototypes to refine dimensions (especially the heatsink and overall thickness) before finalizing any manufacturing files.
+
+---
+*Note: This document represents a "Work in Progress." All elements are subject to change based on prototype testing and team feedback.*
+
+
+(voicechats between 2026-04 and 2026-07 where not summarized)
+
 # Voicechat summary 2026-04-23
 - Analyzed Librem 5 USB C 3.x implementation
 - Found [MUX](https://www.ti.com/product/HD3SS460) and [choke + ESD protector](https://www.digikey.com/en/products/detail/onsemi/EMI8142MUTAG/5801807)	
