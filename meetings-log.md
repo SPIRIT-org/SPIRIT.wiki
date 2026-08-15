@@ -1,3 +1,9 @@
+# Voicechat summary 2026-08-13
+
+Engi and V reviewed the USB test PCB.
+
+
+
 # Voicechat summary 2026-07-23
 
 Mavleague presented new chassis concept renders
