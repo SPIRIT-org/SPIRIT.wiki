@@ -1,12 +1,13 @@
-The actions below are necessary - please understand swapping components often creates a lot of sub issues thus resulting in increasing the workload on contributors.
+The actions below are necessary - please understand swapping components often creates a lot of sub issues thus resulting in increasing the workload on contributors. Of course, if you're just changing a passive component you may not have to check as thoroughly as for an active part. If you think these rules are stupid please communicate and exceptions can be made.
+
 Before suggesting a new or replacement part please:
 
-### Sanity check
-1. Check if the part is in stock and not obsoleted on Digikey. If it's not available on Digikey check LCSC. If it's not available on both, then we can't use it right now.
-2. Check if the datasheet is publicly available, without having to email manufacturers etc.
+### Sanity checks
+1. Check if the part is in stock and not obsoleted on Digikey. If it's not available on Digikey check LCSC. If it's not available on both, then we probably can't use it.
+2. Check if the datasheet is publicly available, without having to email manufacturers, sign NDAs etc.
 3. (If applicable) check if drivers are needed and if yes check if they are available.
 4. Check electrical ratings and basic parameters.
-5. Check if the part wasn't already considered in the GitHub issues.
+5. Check if the part wasn't already considered, a quick search in the issue list should help.
 6. Consider the rest of the system e.g. it is useless to suggest a 4 microphone audio setup if the chip that does the audio processing doesn't support that many inputs. 
 
 ### Provide info
